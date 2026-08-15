@@ -303,6 +303,18 @@ Voice-based interaction with advanced DeFi trading platform.
 
 <div align="center">
 
+## 🎨 **Project Presentation**
+
+Want a complete visual overview of Aawaz?
+
+### 📊 [**View Aawaz Presentation →**](https://canva.link/gol4p8tnkcaag20)
+
+[![View Presentation](https://img.shields.io/badge/🎨_VIEW_PRESENTATION-OPEN_IN_CANVA-00C4CC?style=for-the-badge&labelColor=000000)](https://canva.link/gol4p8tnkcaag20)
+
+</div>
+
+--- 
+
 ## ♿ **Accessibility-First Design**
 
 <img src="https://user-images.githubusercontent.com/74038190/216120981-b9507c36-0e04-4469-8e27-c99271b45ba5.png" width="600">
